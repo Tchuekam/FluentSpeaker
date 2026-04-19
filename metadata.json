@@ -1,0 +1,5 @@
+{
+  "name": "Fluent Reader AI",
+  "description": "An AI-powered document reader that converts text and audio into fluent, human-like speech with customizable voices and speed.",
+  "requestFramePermissions": []
+}
